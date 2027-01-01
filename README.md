@@ -1,5 +1,10 @@
 # Three.js Stage
 
+[![License: MIT](https://img.shields.io/github/license/tuancookiez-hub/hermes-threejs-stage)](LICENSE)
+[![Language](https://img.shields.io/github/languages/top/tuancookiez-hub/hermes-threejs-stage)](https://github.com/tuancookiez-hub/hermes-threejs-stage)
+[![Hermes plugin](https://img.shields.io/badge/Hermes-plugin-6c5ce7)](https://github.com/tuancookiez-hub/hermes-threejs-stage#requirements-and-install)
+[![Last commit](https://img.shields.io/github/last-commit/tuancookiez-hub/hermes-threejs-stage)](https://github.com/tuancookiez-hub/hermes-threejs-stage/commits/main/)
+
 Live three.js r187 scenes and 3D models in Hermes chat.
 
 Ask Hermes for anything 3D, like "show me a double pendulum", "visualise this point cloud" or
